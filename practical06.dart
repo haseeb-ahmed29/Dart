@@ -18,5 +18,22 @@ void main(){
   print("Division(a/b): ${a / b}");
   print("Modulus(a % b): ${a % b}");
   print("Integer Divion(a ~/ b): ${a ~/ b}");
+  int number = 10;
+  number +=5;
+  print("After +=5 : $number");
+  number -=3;
+  print("After -=3 : $number");
+   number *=2;
+  print("After *=2 : $number");
+   number ~/=4;
+  print("After ~/=4 : $number");
 
+  number++;
+  print("After number++: $number");
+  number--;
+  print("After number--: $number");
+
+  // A simple Calculation: average of two numb
+  double average = (a+b)/2;
+  print("Average of a and b:$average" );
 }
