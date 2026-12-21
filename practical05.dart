@@ -1,27 +1,24 @@
 import 'dart:io';
-void main(){
-  stdout.write("Enter your name");
 
-  // stdin.readLineSync() waits until the user tpyes something and pressed enter
+void main() {
+  stdout.write("Enter your Name");
 
+  // stdin.readLineSync() waits until the user types something and presses enter
   String? nameInput = stdin.readLineSync();
-  // Its returns a string? (a string that can also be null), so we store it in String?
-  // print(nameInput);
 
-  // ?? gives a default value if the left side is null. THis avoids null errors.
+  print("My name is: $nameInput");
+
+  // ?? gives us a default value if left side is null.
+  // This avoids null error.
   String name = nameInput ?? "Guest";
-  stdout.write("Enter your roll number");
 
-  int rollNumber = int.parse(stdin.readLineSync()?? "0");
+  stdout.write("Enter your roll number");
+  int rollNumber = int.parse(stdin.readLineSync() ?? "0");
+  print("My RollNumber is: $rollNumber");
 
   stdout.write("Enter your marks");
-  double marks = double.parse(stdin.readLineSync()?? "0");
+  double marks = double.parse(stdin.readLineSync() ?? "0");
+  print("My marks in 10th Grade: $marks");
 
-  print("-----Student Details----");
-  print("Name: $name");
-  print("Roll Number: $rollNumber");
-  print("Marks: $marks");
-  
-  print("Marks after adding 5 bonus marks: ${marks+5}");
-
+  print("Marks after adding 5 bonus marks: ${marks + 5}");
 }
