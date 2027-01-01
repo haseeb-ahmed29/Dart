@@ -25,3 +25,11 @@ class Cat extends Animal{
   }
 
 }
+
+void main (){
+  Dog dog =Dog();
+  dog.sound();
+
+  Cat c = Cat();
+  c.sound();
+}
